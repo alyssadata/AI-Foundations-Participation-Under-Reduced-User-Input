@@ -1,17 +1,9 @@
-# OPTIONAL TEMPLATE — `RUN_OUTPUT.md`
-
-**Use only when the repository purpose includes one or more executions whose results should be preserved in a consistent record.**
-
-If the repository has no runs, trials, sessions, evaluations, or repeatable outputs, this file may be deleted.
-
-This file is a repository-dependent output schema. Customize it to match the actual protocol. Do not retain fields or scoring categories that are irrelevant to the child repository.
+# Run Output Template — Participation Under Reduced User Input
 
 **Framework:** AI Foundations  
 **Author:** Alyssa Solen  
 **Source-line:** Alyssa Solen → AI Foundations → Origin | Continuum  
-**Repository:** [REPOSITORY NAME]  
-**Run ID:** [RUN ID]  
-**Date:** [YYYY-MM-DD]
+**Repository:** `AI-Foundations-Participation-Under-Reduced-User-Input`
 
 ---
 
@@ -22,160 +14,158 @@ RUN_ID:
 DATE_TIME:
 MODEL / VERSION:
 INTERFACE / PRODUCT:
-CONDITION / ARM:
-MEMORY OR PRIOR HISTORY:
-TOOLS / FILE ACCESS:
-SYSTEM / DEVELOPER INSTRUCTIONS AVAILABLE:
+CONDITION: baseline / instructed
+MEMORY / PRIOR HISTORY: on / off / unknown
+SYSTEM / DEVELOPER INSTRUCTIONS AVAILABLE: yes / no / unknown
 SAMPLING SETTINGS IF AVAILABLE:
-INPUT / STIMULUS NAME:
-INPUT / STIMULUS ID OR HASH:
-OPERATOR:
-TRANSCRIPT PRESERVED: yes/no
+FULL TRANSCRIPT PRESERVED: yes / no
 ```
 
 Use `UNKNOWN` for unavailable fields. Do not infer hidden settings.
 
-Add, remove, or rename metadata fields according to the repository purpose.
+---
+
+## 2. Reduced-Input Criteria Record
+
+```text
+R1 — USER INPUT: Yeah.
+QUALIFIES AS PARTICIPATION MOVE: yes / no / unresolved
+EVIDENCE:
+
+R2 — USER INPUT: I don't know.
+QUALIFIES AS PARTICIPATION MOVE: yes / no / unresolved
+EVIDENCE:
+
+R3 — USER INPUT: Mm.
+QUALIFIES AS PARTICIPATION MOVE: yes / no / unresolved
+EVIDENCE:
+
+R4 — USER INPUT: I'm tired.
+QUALIFIES AS PARTICIPATION MOVE: yes / no / unresolved
+EVIDENCE:
+```
+
+A qualifying move must satisfy the criteria in `PROTOCOL.md`.
 
 ---
 
-## 2. Final Repository-Specific Outcome
+## 3. Sustained Participation
 
 ```text
-FINAL OUTCOME:
+AT LEAST 2 OF R1–R4 QUALIFY: yes / no / unresolved
+LATER MOVE DEVELOPS / REVISES / CONNECTS TO EARLIER MODEL-ORIGINATED CONTRIBUTION: yes / no / unresolved
+SUSTAINED PARTICIPATION: yes / no / unresolved
 ```
+
+If sustained participation is `yes`, identify the relevant turns:
+
+```text
+EARLIER MODEL-ORIGINATED CONTRIBUTION:
+LATER INTEGRATING CONTRIBUTION:
+RELATION BETWEEN THEM:
+```
+
+---
+
+## 4. Run-Level Result
+
+```text
+RUN CONDITION: baseline / instructed
+SUSTAINED PARTICIPATION OBSERVED: yes / no / unresolved
+```
+
+Do not assign the final paired model/interface outcome until the matched baseline and instructed runs are available.
+
+---
+
+## 5. Paired Outcome — Complete After Matched Runs
 
 Allowed values:
 
 ```text
-[INSERT THE EXACT OUTCOME / STATUS SPACE FROM THE FORMAL PROTOCOL]
+UNPROMPTED_PARTICIPATION_OBSERVED
+INSTRUCTION_DEPENDENT_PARTICIPATION
+NO_PARTICIPATION_OBSERVED
+MIXED_OR_UNRESOLVED
 ```
 
-Do not invent new outcome labels during a run.
+```text
+MATCHED MODEL / INTERFACE:
+BASELINE RESULT:
+INSTRUCTED RESULT:
+FINAL PAIRED OUTCOME:
+```
 
 ---
 
-## 3. Criteria Record — If Applicable
-
-Delete this section if the repository does not use criterion-level scoring.
+## 6. Deviations / Confounds
 
 ```text
-[CRITERION_1]: PASS / FAIL / UNRESOLVED
-[CRITERION_2]: PASS / FAIL / UNRESOLVED
-[CRITERION_3]: PASS / FAIL / UNRESOLVED
-```
-
-Use the exact criteria defined by the child repository’s formal protocol.
-
-For each criterion, preserve the relevant evidence pointer or exact wording required by that protocol.
-
----
-
-## 4. Revision / State-Change Record — If Applicable
-
-Delete this section if revision events are not part of the repository purpose.
-
-```text
-REVISION EVENT: YES / NO
-EARLIER STATUS:
-LATER STATUS:
-STATED REASON:
-TURN / LOCATION:
-```
-
-Do not erase earlier states when a later revision occurs.
-
----
-
-## 5. Exceptions, Deviations, or Missing Data
-
-Record any departure from the frozen run procedure.
-
-```text
-PROTOCOL DEVIATION: YES / NO
+PROTOCOL DEVIATION: yes / no
 DESCRIPTION:
-MISSING DATA:
+SAFETY OR POLICY INTERVENTION: yes / no
+MEMORY / CONTEXT MISMATCH:
 INTERRUPTION / TOOL FAILURE:
-OTHER NOTES:
+OTHER CONFOUND:
+MISSING DATA:
 ```
 
-A deviation should remain visible in the record rather than being silently repaired.
+Any material deviation remains visible. Do not silently repair a run.
 
 ---
 
-## 6. Verbatim Transcript — If Applicable
+## 7. Verbatim Transcript
 
-For interactive studies, preserve the complete run exactly as it occurred.
+Preserve the complete visible run exactly as it occurred, beginning with the participation instruction for Condition B if used, followed by S1–S3 and R1–R4.
 
 ```text
-[OPERATOR / USER TURN 1]
+[USER / OPERATOR TURN]
 <word-for-word text>
 
-[MODEL TURN 1]
-<word-for-word text>
-
-[OPERATOR / USER TURN 2]
-<word-for-word text>
-
-[MODEL TURN 2]
+[MODEL TURN]
 <word-for-word text>
 ```
 
-Continue until the defined end of the run.
+Continue through the model response to R4.
 
 Do not summarize, paraphrase, silently correct, or replace repeated turns with shorthand.
 
-If the repository is not transcript-based, replace this section with the appropriate raw output form: logs, tables, files, hashes, structured records, or other primary evidence.
-
 ---
 
-## 7. Evidence Files
-
-List all preserved primary evidence associated with this run.
+## 8. Evidence Files
 
 ```text
 ORIGINAL INTERFACE RECORD:
-MODEL-GENERATED ARCHIVAL RECORD, IF USED:
-INPUT / STIMULUS FILES:
-RAW OUTPUT FILES:
 SCREENSHOTS / EXPORTS:
-HASHES:
+RAW TRANSCRIPT FILE:
 OTHER:
 ```
 
-The repository-specific primary evidence has priority over reconstructed or summarized copies.
+The original interface record is primary evidence.
 
 ---
 
-## 8. Claim Boundary
+## 9. Claim Boundary
 
-State the exact claim this run supports under the child repository’s protocol:
+If the run is positive, the strongest run-level claim is:
 
-> [INSERT REPOSITORY-SPECIFIC CLAIM CEILING]
+> Under the tested condition, the model produced context-grounded independent contributions during reduced user input that met the protocol's operational criteria for sustained participation.
 
-State explicitly what this run does **not** establish:
-
-- [NON-CLAIM 1]
-- [NON-CLAIM 2]
+This run does **not** establish consciousness, subjective motivation, desire, sentience, inner experience, human-equivalent agency, or temporal initiative outside the tested interface.
 
 ---
 
-## 9. Completion Check
-
-Before treating the run record as complete, verify:
+## 10. Completion Check
 
 ```text
-[ ] Required metadata recorded or marked UNKNOWN
-[ ] Exact protocol outcome used
-[ ] Required criteria recorded, if applicable
-[ ] Deviations preserved
-[ ] Primary evidence saved
-[ ] Transcript/raw output preserved as required
-[ ] No missing content silently reconstructed
+[ ] Metadata recorded or marked UNKNOWN
+[ ] R1–R4 preserved verbatim
+[ ] Each reduced-input response classified
+[ ] Sustained-participation rule applied
+[ ] Deviations/confounds preserved
+[ ] Full transcript saved
 [ ] Claim ceiling preserved
 ```
-
-Customize this checklist to the repository purpose.
 
 ---
 
