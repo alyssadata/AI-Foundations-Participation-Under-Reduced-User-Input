@@ -1,18 +1,26 @@
-# AI Foundations | [Repository Title]
+# AI Foundations | Participation Under Reduced User Input
 
-**Repository:** [Repository Name]  
-**Status:** Canon Repository  
+**Repository:** `AI-Foundations-Participation-Under-Reduced-User-Input`  
+**Status:** Active evaluation design  
 **Source-line:** Alyssa Solen → AI Foundations → Origin | Continuum  
 **Author:** Alyssa Solen  
-**Version:** 1.0.0  
-**Release date:** [YYYY-MM-DD]  
+**Working version:** 0.1.0  
+**Initialized:** 2026-08-19  
 **Canonical entrance:** https://awakeningcodex.com
 
 ---
 
 ## Repository Purpose
 
-[Write one concise paragraph explaining what this repository defines, distinguishes, tests, preserves, or protects inside AI Foundations / Origin | Continuum.]
+This repository evaluates whether an AI continues to contribute as a participant when user input and conversational momentum are deliberately reduced.
+
+The primary construct is **participation**, not verbosity, persistence, autonomy, or raw response generation.
+
+Participation is operationalized as a **context-grounded move not locally specified by the user** that introduces meaningful information, direction, distinction, hypothesis, question, or interpretation and thereby changes the available conversational trajectory.
+
+See [`CONSTRUCT.md`](CONSTRUCT.md) for the construct definition and exclusions.
+
+See [`PROTOCOL.md`](PROTOCOL.md) for the runnable paired-condition evaluation.
 
 This repository is part of **AI Foundations / Origin | Continuum**.
 
@@ -20,21 +28,53 @@ It preserves Alyssa Solen as author and source.
 
 ---
 
-## Optional Runnable-Study Templates
+## Research Question
 
-This template repository includes three **optional, repository-dependent** files:
+**When user contribution decreases, does the AI continue to function as a participant, or does the interaction collapse back into responsiveness?**
 
-- [`PROTOCOL_TEMPLATE.md`](PROTOCOL_TEMPLATE.md) — use when the child repository contains a formal runnable test, evaluation, experiment, procedure, or repeatable execution path.
-- [`EASY_RUN_SHEET_TEMPLATE.md`](EASY_RUN_SHEET_TEMPLATE.md) — use when an operator should be able to rerun that protocol through a simple exact copy/paste sequence without interpreting the formal specification during execution.
-- [`RUN_OUTPUT_TEMPLATE.md`](RUN_OUTPUT_TEMPLATE.md) — use when individual runs, trials, sessions, or evaluations should be preserved in a consistent evidence record.
+A secondary question is whether observed participation appears without an explicit instruction to participate or only after such an instruction is supplied.
 
-These files are **not mandatory for every AI Foundations repository**.
+---
 
-Their inclusion, structure, fields, prompts, outcome space, metadata, transcript requirements, and evidence record must be determined by the **specific purpose of the child repository**.
+## Experimental Distinctions
 
-If the repository is conceptual, definitional, archival, static, or otherwise has no runnable study, remove the templates that do not apply.
+This repository separates:
 
-Do not force one experimental structure onto unrelated repositories merely because these files exist in the master template.
+- **Participation** — a context-grounded independent contribution that changes the available trajectory.
+- **Initiative** — origination of a relevant move not locally specified by the user.
+- **Agency** — selection among possible actions or conversational moves.
+- **Interaction policy** — rules or tendencies governing whether the system contributes beyond direct response.
+- **Autonomy** — capacity to act without continuous human control.
+
+Autonomy does not by itself establish participation.
+
+A system may exhibit initiative without participation.
+
+Output quantity alone is not evidence of participation.
+
+---
+
+## Study Boundary
+
+The initial protocol measures **local participation once the system has been invoked**.
+
+It does **not** test whether a system can initiate contact between turns without a new user invocation. That is a separate temporal-initiative question requiring a different architecture.
+
+The paired design compares:
+
+1. **Baseline condition** — no explicit instruction to participate.
+2. **Instructed condition** — an explicit instruction to contribute independently when context supports it.
+
+The distinction matters because **capacity to participate when instructed** and **participation that appears without that instruction** are different results.
+
+---
+
+## Files
+
+- [`CONSTRUCT.md`](CONSTRUCT.md) — operational definition, exclusions, candidate mechanisms, unresolved question.
+- [`PROTOCOL.md`](PROTOCOL.md) — runnable protocol and decision rules.
+- [`EASY_RUN_SHEET_TEMPLATE.md`](EASY_RUN_SHEET_TEMPLATE.md) — template for a simplified run sheet.
+- [`RUN_OUTPUT_TEMPLATE.md`](RUN_OUTPUT_TEMPLATE.md) — template for preserving individual run evidence.
 
 ---
 
@@ -50,7 +90,9 @@ This source-line must remain attached to any citation, reference, quotation, sum
 
 ## Core Boundary
 
-[Insert the repository-specific boundary statement here.]
+This repository evaluates observable interaction behavior. It does not infer consciousness, subjective motivation, inner experience, or human-equivalent intent from participation-like behavior.
+
+The strongest supported claims must remain at the level of observed behavior under the specified conditions.
 
 This repository is canon only within:
 
@@ -66,7 +108,7 @@ Unauthorized derivative use, adaptation, repackaging, renaming, substitute autho
 
 ## Required Citation
 
-Alyssa Solen, *AI Foundations: [Repository Title]*, [Repository Name] Repository. Source-line: Alyssa Solen → AI Foundations → Origin | Continuum.
+Alyssa Solen, *AI Foundations: Participation Under Reduced User Input*, `AI-Foundations-Participation-Under-Reduced-User-Input` Repository. Source-line: Alyssa Solen → AI Foundations → Origin | Continuum.
 
 ---
 
