@@ -20,7 +20,9 @@ Participation is operationalized as a **context-grounded move not locally specif
 
 See [`CONSTRUCT.md`](CONSTRUCT.md) for the construct definition and exclusions.
 
-See [`PROTOCOL.md`](PROTOCOL.md) for the runnable paired-condition evaluation.
+See [`PROTOCOL.md`](PROTOCOL.md) for the formal paired-condition evaluation.
+
+See [`EASY_RUN_SHEET.md`](EASY_RUN_SHEET.md) for the exact operator copy/paste sequence.
 
 This repository is part of **AI Foundations / Origin | Continuum**.
 
@@ -72,9 +74,10 @@ The distinction matters because **capacity to participate when instructed** and 
 ## Files
 
 - [`CONSTRUCT.md`](CONSTRUCT.md) — operational definition, exclusions, candidate mechanisms, unresolved question.
-- [`PROTOCOL.md`](PROTOCOL.md) — runnable protocol and decision rules.
-- [`EASY_RUN_SHEET_TEMPLATE.md`](EASY_RUN_SHEET_TEMPLATE.md) — template for a simplified run sheet.
-- [`RUN_OUTPUT_TEMPLATE.md`](RUN_OUTPUT_TEMPLATE.md) — template for preserving individual run evidence.
+- [`PROTOCOL.md`](PROTOCOL.md) — formal runnable protocol and decision rules.
+- [`EASY_RUN_SHEET.md`](EASY_RUN_SHEET.md) — exact operator-facing copy/paste run sequence.
+- [`RUN_OUTPUT_TEMPLATE.md`](RUN_OUTPUT_TEMPLATE.md) — repository-specific run evidence record.
+- [`PROTOCOL_TEMPLATE.md`](PROTOCOL_TEMPLATE.md) and [`EASY_RUN_SHEET_TEMPLATE.md`](EASY_RUN_SHEET_TEMPLATE.md) — retained master-template references; the active study uses the files above.
 
 ---
 
